@@ -11,4 +11,5 @@ This repository contains code for the classification of medical signals using ma
 
 3. contains seizure classification using CNNs trained on -> [CHB-MIT Scalp EEG Database](https://physionet.org/content/chbmit/1.0.0/)
 
-4. Contains Parkinson's classification using CNNs, trained on -> [UC San Diego Resting State EEG Data from Patients with Parkinson's Disease]((https://openneuro.org/datasets/ds002778/versions/1.0.4)
+4. Contains Parkinson's classification using CNNs, trained on -> [UC San Diego Resting State EEG Data from Patients with Parkinson's Disease](https://openneuro.org/datasets/ds002778/versions/1.0.4)
+
